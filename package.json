@@ -1,0 +1,32 @@
+{
+  "name": "number-cruncher-site",
+  "version": "1.0.0",
+  "description": "Number Cruncher - Building Brilliant Minds Across the World",
+  "main": "script.js",
+  "scripts": {
+    "build": "esbuild speed-insights-init.js --bundle --outfile=speed-insights.bundle.js --format=iife",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tanush699/Number_Cruncher-site.git"
+  },
+  "keywords": [
+    "education",
+    "mathematics",
+    "abacus",
+    "vedic-maths"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tanush699/Number_Cruncher-site/issues"
+  },
+  "homepage": "https://github.com/tanush699/Number_Cruncher-site#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
